@@ -18,7 +18,7 @@ public enum TagInfoImport {
         let records = section(text, id: "06")
         return CardReading(balance: Balance(principal: principal, credit: value(section(text, id: "0C"))),
                            number: number.flatMap { $0.count == 16 ? $0 : nil },
-                           brand: brand, movements: records.isEmpty ? nil : TransitMovement.decode(records))
+                           brand: brand, movements: records.isEmpty ? nil : TransitMovement.decode(Data(records)))
     }
 
     private static func section(_ text: String, id: String) -> [UInt8] {
