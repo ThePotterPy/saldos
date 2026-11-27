@@ -10,7 +10,7 @@ let package = Package(
     ],
     targets: [
         .target(name: "SaldoApp", dependencies: ["SaldoCore"]),
-        .target(name: "SaldoCore"),
+        .target(name: "SaldoCore", resources: [.copy("Resources/bus_catalog.tsv")]),
         .testTarget(name: "SaldoCoreTests", dependencies: ["SaldoCore"])
     ]
 )

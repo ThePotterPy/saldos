@@ -1,6 +1,6 @@
 import Foundation
 
-public struct Balance: Equatable, Sendable {
+public struct Balance: Equatable, Codable, Sendable {
     public let principal: Int
     public let credit: Int?
     public var net: Int? { credit.map { principal + min($0, 0) } }
@@ -33,6 +33,33 @@ public struct BalanceReader {
     // Consulta las mismas operaciones de lectura que el lector Android.
     public func read() async throws -> Balance {
         try await selectTransitApplication()
+        return try await readBalance()
+    }
+
+    public func readCard() async throws -> CardReading {
+        try await selectTransitApplication()
+        let balance = try await readBalance()
+        let rawRecords = try? await query(0xBB, Data([6, 0, 0, 0, 0, 0, 0]))
+        let identity = try? await query(0xBD, Data([1, 0, 0, 0, 32, 0, 0]))
+        var number: String?
+        var brand: TransitBrand?
+        if let identity, identity.count == 32 {
+            let bytes = Array(identity)
+            let candidate = bytes[2..<9].reduce(UInt64(0)) { ($0 << 8) | UInt64($1) }
+            let digits = String(candidate)
+            if digits.count == 16 { number = digits }
+            let marker = bytes[20]
+            if marker == 2 || marker == 3,
+               let issuer = try? await query(0xBD, Data([7, 4, 0, 0, 1, 0, 0])),
+               (issuer.count == 1 && issuer.first == marker || issuer.count == 64 && Array(issuer)[4] == marker) {
+                brand = marker == 3 ? .jaha : .mas
+            }
+        }
+        return CardReading(balance: balance, number: number, brand: brand,
+                           movements: rawRecords.flatMap(TransitMovement.decode))
+    }
+
+    private func readBalance() async throws -> Balance {
         let principal = try await readValue(file: 9)
         guard principal >= 0 else { throw BalanceReadError.invalidBalance }
         let credit = try? await readValue(file: 12)

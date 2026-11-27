@@ -1,13 +1,14 @@
 #if os(iOS)
 @preconcurrency import CoreNFC
 import Foundation
+import CryptoKit
 import Observation
 import SaldoCore
 
 @MainActor
 @Observable
 final class NFCBalanceSession: NSObject, NFCTagReaderSessionDelegate {
-    private(set) var balance: Balance?
+    var didRead: ((String, CardReading) -> Void)?
     private(set) var message: String?
     private(set) var reading = false
 
@@ -23,7 +24,6 @@ final class NFCBalanceSession: NSObject, NFCTagReaderSessionDelegate {
             return
         }
 
-        balance = nil
         reading = true
         session = newSession
         newSession.alertMessage = "Acercá tu tarjeta a la parte superior del iPhone."
@@ -72,9 +72,10 @@ final class NFCBalanceSession: NSObject, NFCTagReaderSessionDelegate {
                     }
                     return try await mifare.sendMiFareISO7816Command(command)
                 }
-                let result = try await reader.read()
+                let result = try await reader.readCard()
                 guard self.session === session else { return }
-                balance = result
+                let token = SHA256.hash(data: mifare.identifier).map { String(format: "%02x", $0) }.joined()
+                didRead?(token, result)
                 session.alertMessage = "Listo. Podés retirar la tarjeta."
                 self.session = nil
                 reading = false

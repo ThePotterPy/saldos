@@ -36,7 +36,7 @@ jobs:
           set -euo pipefail
           app="$RUNNER_TEMP/SaldoBuild/Build/Products/Release-iphoneos/SaldoViajeIOS.app"
           executable="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$app/Info.plist")"
-          xcrun lipo -verify_arch arm64 "$app/$executable"
+          xcrun lipo "$app/$executable" -verify_arch arm64
           usage="$(/usr/libexec/PlistBuddy -c 'Print :NFCReaderUsageDescription' "$app/Info.plist")"
           test -n "$usage"
           test "$(/usr/libexec/PlistBuddy -c 'Print :com.apple.developer.nfc.readersession.formats:0' NFC.entitlements)" = TAG

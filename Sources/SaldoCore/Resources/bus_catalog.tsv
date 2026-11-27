@@ -1,0 +1,418 @@
+# Local catalog snapshot 2026-10-19T00:24:39.755879+00:00
+jaha:1	jaha	1	LINEA 1		
+jaha:1:7d225e89da1d4dc5	jaha	1	LINEA 1	RAMAL 1-2 VUELTA	Vuelta
+jaha:1:15f2d79017102bb0	jaha	1	LINEA 1	RAMAL 1-2  SALIDA	
+jaha:1:50a34620d87bd72a	jaha	1	LINEA 1	RAMAL BAÑADO SUR	
+jaha:1:bec29b2715826a5e	jaha	1	LINEA 1	RAMAL SANTA MARIA - IDA	Ida
+jaha:2	jaha	2	LINEA 2		
+jaha:2:d32176c4c6b800aa	jaha	2	LINEA 2	A Ida	Ida
+jaha:2:bceb797e94cf4454	jaha	2	LINEA 2	A Vuelta	Vuelta
+jaha:2:3c7cba352e31c013	jaha	2	LINEA 2	B Ida	Ida
+jaha:2:c8dc4716c2a69c06	jaha	2	LINEA 2	B Vuelta	Vuelta
+jaha:5	jaha	5	LINEA 5 CH		
+jaha:5:bbe6cb1f00280324	jaha	5	LINEA 5 CH	Centro - IDA	Ida
+jaha:5:1f872e8f96275d4b	jaha	5	LINEA 5 CH	Centro - Vuelta	Vuelta
+jaha:5:c2f66cc7b7b4762f	jaha	5	LINEA 5 CH	Terminal - IDA	Ida
+jaha:5:d96bd54c5bfef408	jaha	5	LINEA 5 CH	Terminal - VUELTA	Vuelta
+jaha:6	jaha	6	LINEA 6		
+jaha:6:fe2d176cee927830	jaha	6	LINEA 6	RAMAL 1 - IDA	Ida
+jaha:6:8c8f57cf1058ee55	jaha	6	LINEA 6	RAMAL 1 - VUELTA	Vuelta
+jaha:6:1e8f9b9e9f25ea99	jaha	6	LINEA 6	RAMAL 2-IDA	Ida
+jaha:6:bf7e167f1766669c	jaha	6	LINEA 6	RAMAL 2-VUELTA	Vuelta
+jaha:6:529b52c49039fdf5	jaha	6	LINEA 6	RAMAL DIRECTO-IDA	Ida
+jaha:6:16da396e4a6ff2d8	jaha	6	LINEA 6	RAMAL DIRECTO-VUELTA	Vuelta
+jaha:6:50da3e1d5f5d3479	jaha	6	LINEA 6	Ramal Rojas Cañada - La Querencia	
+jaha:8	jaha	8	LINEA 8		
+jaha:8:a329ccb899362a9c	jaha	8	LINEA 8	ITINERARIO 1	
+jaha:8:f7e78a9797b403de	jaha	8	LINEA 8	Itinerario 2	
+jaha:8:fa6486791f88beed	jaha	8	LINEA 8	ITINERARIO 3	
+jaha:10	jaha	10	LINEA 10		
+jaha:11	jaha	11	LINEA 11		
+jaha:11:c2a4e1991a0c7c8e	jaha	11	LINEA 11	DIRECTO IDA	Ida
+jaha:11:04ad9472f565a2f8	jaha	11	LINEA 11	DIRECTO VUELTA	Vuelta
+jaha:11:8fe09c22969a8acd	jaha	11	LINEA 11	RAMAL KOKUERE	
+jaha:23	jaha	23	LINEA 23		
+jaha:23:a720215e9cfea00c	jaha	23	LINEA 23	Limpio Ida	Ida
+jaha:23:402b23c4b13266a2	jaha	23	LINEA 23	Limpio Vuelta	Vuelta
+jaha:23:f9e911f78dac69de	jaha	23	LINEA 23	Zeballos Cue Ida	Ida
+jaha:23:ac977c7c1e521911	jaha	23	LINEA 23	Zeballos Cue Vuelta	Vuelta
+jaha:24	jaha	24	LINEA 24		
+jaha:24:25cb78e010e4c46a	jaha	24	LINEA 24	Circular Ida	Ida
+jaha:24:7ac514306cd2aa6e	jaha	24	LINEA 24	Circular Vuelta	Vuelta
+jaha:27	jaha	27	LINEA 27		
+jaha:27:25cb78e010e4c46a	jaha	27	LINEA 27	Circular Ida	Ida
+jaha:27:7ac514306cd2aa6e	jaha	27	LINEA 27	Circular Vuelta	Vuelta
+jaha:28	jaha	28	LINEA 28		
+jaha:28:0e042ba99f35c1c5	jaha	28	LINEA 28	1 Ida	Ida
+jaha:28:be1dfe3bdf675675	jaha	28	LINEA 28	1 Vuelta	Vuelta
+jaha:28:6f3a6ef1530d69ac	jaha	28	LINEA 28	2 Ida	Ida
+jaha:28:df9655c484eb15a3	jaha	28	LINEA 28	2 Vuelta	Vuelta
+jaha:30	jaha	30	LINEA 30		
+jaha:30:85a547d8a21c44f8	jaha	30	LINEA 30	IDA	Ida
+jaha:30:7088797bb889feec	jaha	30	LINEA 30	VUELTA	Vuelta
+jaha:30:d19d2ece053b6f2c	jaha	30	LINEA 30	Amarillo 4 Ida	Ida
+jaha:30:f8059be0dc6ce0d7	jaha	30	LINEA 30	Amarillo 4 Vuelta	Vuelta
+jaha:30:00278eb897b8f971	jaha	30	LINEA 30	Amarillo Cañada San Rafael 4 Ida	Ida
+jaha:30:e2acc7c22f17e597	jaha	30	LINEA 30	Amarillo Cañada San Rafael 4 Vuelta	Vuelta
+jaha:30:8d03e89e7ce1d4c7	jaha	30	LINEA 30	Azul (1) Ida	Ida
+jaha:30:0a8d9d9372f24ae8	jaha	30	LINEA 30	Azul (1) Vuelta	Vuelta
+jaha:30:8404759477839584	jaha	30	LINEA 30	Azul Aeropuerto (2) Ida	Ida
+jaha:30:99a8ee4d8051465c	jaha	30	LINEA 30	Azul Aeropuerto (2) Vuelta	Vuelta
+jaha:30:2b8a3905830119ed	jaha	30	LINEA 30	Rojo (3) Ida	Ida
+jaha:30:051da995c0044a53	jaha	30	LINEA 30	Rojo 3 Vuelta	Vuelta
+jaha:30:40f93f76233ea7a3	jaha	30	LINEA 30	Verde 5 Ida	Ida
+jaha:30:3ae0431d7d764d1d	jaha	30	LINEA 30	Verde 5 Vuelta	Vuelta
+jaha:30:7952fd25834d75ba	jaha	30	LINEA 30	Verde Aeropuerto 6 Ida	Ida
+jaha:30:0909026d87ef47b6	jaha	30	LINEA 30	Verde Aeropuerto 6 Vuelta	Vuelta
+jaha:31	jaha	31	LINEA 31		
+jaha:31:eaa6b81c2a21380f	jaha	31	LINEA 31	4 MOJONES-LINEA 8 (IDA)	Ida
+jaha:31:f7a619cf99d8a9bf	jaha	31	LINEA 31	4 MOJONES-LINEA 8 (VUELTA)	Vuelta
+jaha:31:45918f45a7003f65	jaha	31	LINEA 31	Linea 31 salida	
+jaha:31:8754ff12f48cc9a7	jaha	31	LINEA 31	RAMAL 4 MOJONES-IDA	Ida
+jaha:31:14397fed3d4d6422	jaha	31	LINEA 31	RAMAL 4 MOJONES-VUELTA	Vuelta
+jaha:31:001c3f117bca6317	jaha	31	LINEA 31	RAMAL SANTA LUCIA-IDA	Ida
+jaha:31:f6ae01f036b81d8b	jaha	31	LINEA 31	RAMAL SANTA LUCIA-VUELTA	Vuelta
+jaha:31:347e9613a3e7ea25	jaha	31	LINEA 31	SANTA LUCIA-LINEA 8 (IDA)	Ida
+jaha:31:a6aa9a85ffdb042d	jaha	31	LINEA 31	SANTA LUCIA-LINEA 8 (VUELTA)	Vuelta
+jaha:33	jaha	33	LINEA 33		
+jaha:33:0e042ba99f35c1c5	jaha	33	LINEA 33	1 Ida	Ida
+jaha:33:be1dfe3bdf675675	jaha	33	LINEA 33	1 Vuelta	Vuelta
+jaha:34	jaha	34	LINEA 34		
+jaha:34:3614d1228cf817bb	jaha	34	LINEA 34	Colonia Juan de Salazar Ida	Ida
+jaha:34:b4c5b851e456b0f4	jaha	34	LINEA 34	Colonia Juan de Salazar Vuelta	Vuelta
+jaha:34:b782937d7663f499	jaha	34	LINEA 34	Don Bosco Ida	Ida
+jaha:34:0a05d627cfb013be	jaha	34	LINEA 34	Don Bosco Vuelta	Vuelta
+jaha:34:c89970790b54bc48	jaha	34	LINEA 34	Isla Aveiro Ida	Ida
+jaha:34:962a39e6ae6b026d	jaha	34	LINEA 34	Isla Aveiro Vuelta	Vuelta
+jaha:34:5557350eccd6ab46	jaha	34	LINEA 34	Piquete Cue Ida	Ida
+jaha:34:68ffeb620b150125	jaha	34	LINEA 34	Piquete Cue Vuelta	Vuelta
+jaha:34:a33c0fd389c0f16c	jaha	34	LINEA 34	Salado (Villa Madrid 4ta. Fase) Ida	Ida
+jaha:34:b708374cecba9c0a	jaha	34	LINEA 34	Salado (Villa Madrid 4ta. Fase) Vuelta	Vuelta
+jaha:34:90ce8a8d51a77ab1	jaha	34	LINEA 34	Villa Jardín Ida	Ida
+jaha:34:d550e83aa2edff0e	jaha	34	LINEA 34	Villa Jardín Vuelta	Vuelta
+jaha:34:c3f6b925c8132a7f	jaha	34	LINEA 34	Villa Madrid Ida	Ida
+jaha:34:6caae64a21b5d8fc	jaha	34	LINEA 34	Villa Madrid Vuelta	Vuelta
+jaha:35	jaha	35	LINEA 35		
+jaha:37	jaha	37	LINEA 37		
+jaha:37:2b4b5884d7237ce0	jaha	37	LINEA 37	RAMAL ARTIGAS	
+jaha:37:6dc5f725641dc477	jaha	37	LINEA 37	RAMAL ARTIGAS-IDA	Ida
+jaha:37:f782064d0c5d0213	jaha	37	LINEA 37	RAMAL ARTIGAS-VUELTA	Vuelta
+jaha:37:e664253310a44dda	jaha	37	LINEA 37	RAMAL ESPAÑA	
+jaha:37:971af61f38d5933e	jaha	37	LINEA 37	RAMAL ESPAÑA-IDA	Ida
+jaha:37:90dd00233d370260	jaha	37	LINEA 37	RAMAL ESPAÑA-VUELTA	Vuelta
+jaha:38	jaha	38	LINEA 38		
+jaha:38:85a547d8a21c44f8	jaha	38	LINEA 38	IDA	Ida
+jaha:38:7088797bb889feec	jaha	38	LINEA 38	VUELTA	Vuelta
+jaha:38:dac5d30fa358ad1a	jaha	38	LINEA 38	GICAL San Antonio Ida	Ida
+jaha:38:f9773e3c2ebe818c	jaha	38	LINEA 38	GICAL San Antonio Vuelta	Vuelta
+jaha:38:07b1305f578928b1	jaha	38	LINEA 38	MBOKAJATY - SALINAS IDA	Ida
+jaha:38:7676973fededb52a	jaha	38	LINEA 38	Salinas Ida	Ida
+jaha:38:13ec4ff7b2fc9050	jaha	38	LINEA 38	Salinas Vuelta	Vuelta
+jaha:38:f45962437a64412d	jaha	38	LINEA 38	Thompson Ida	Ida
+jaha:38:f81ffa8d4d3c38c6	jaha	38	LINEA 38	Thompson Vuelta	Vuelta
+jaha:38:b23afcf66106357f	jaha	38	LINEA 38	Ytororo Ida	Ida
+jaha:38:187921f2f4d7625a	jaha	38	LINEA 38	Ytororo Vuelta	Vuelta
+jaha:40	jaha	40	LINEA 40		
+jaha:40:6025b367a33fe24c	jaha	40	LINEA 40	ENTIDAD ZONAL N2-IDA	Ida
+jaha:40:32834f42fa7693e7	jaha	40	LINEA 40	ENTIDAD ZONAL N2-VUELTA	Vuelta
+jaha:41	jaha	41	LINEA 41		
+jaha:41:deafa6e89af66cee	jaha	41	LINEA 41	1 Terminal	
+jaha:41:4db529e9dc3b61a3	jaha	41	LINEA 41	2 Felix Bogado	
+jaha:41:5c9559d33035c734	jaha	41	LINEA 41	3 Felix Bogado	
+jaha:41:99a0cdc098f8fa31	jaha	41	LINEA 41	3 Santo Domingo	
+jaha:45	jaha	45	LINEA 45		
+jaha:45:79b0a60193ea409c	jaha	45	LINEA 45	Sinalco – IDA	Ida
+jaha:45:efabde77a82aeba5	jaha	45	LINEA 45	Sinalco – VUELTA	Vuelta
+jaha:45:b7eba095f1c17e2b	jaha	45	LINEA 45	Tayazuape – IDA	Ida
+jaha:45:4746a63e7eb3143e	jaha	45	LINEA 45	Tayazuape – VUELTA	Vuelta
+jaha:47	jaha	47	LINEA 47		
+jaha:47:3128045b1683caf7	jaha	47	LINEA 47	ACCESO SUR IPS IDA	Ida
+jaha:47:871eb4fd43805b4b	jaha	47	LINEA 47	ACCESO SUR IPS VUELTA	Vuelta
+jaha:47:34fa43573a93ebe7	jaha	47	LINEA 47	POTRERITO-MERCADO 4 IDA	Ida
+jaha:47:01e65b086326d96e	jaha	47	LINEA 47	POTRERITO MERCADO4 VUELTA	Vuelta
+jaha:49	jaha	49	LINEA 49		
+jaha:49:25cb78e010e4c46a	jaha	49	LINEA 49	Circular Ida	Ida
+jaha:49:7ac514306cd2aa6e	jaha	49	LINEA 49	Circular Vuelta	Vuelta
+jaha:50	jaha	50	LINEA 50		
+jaha:50:55e11337a2ec7ec7	jaha	50	LINEA 50	Compañia 7 - IDA	Ida
+jaha:50:5540d2ae1a878888	jaha	50	LINEA 50	Compañia 7 - VUELTA	Vuelta
+jaha:50:3dafa14abee13139	jaha	50	LINEA 50	Compañia 8 - IDA	Ida
+jaha:50:a604525a6d44b9e9	jaha	50	LINEA 50	Compañia 8 - VUELTA	Vuelta
+jaha:50:217b21a822e1300b	jaha	50	LINEA 50	Mbokajaty - IDA	Ida
+jaha:50:31b769664dd67f1f	jaha	50	LINEA 50	Mbokajaty - VUELTA	Vuelta
+jaha:53	jaha	53	LINEA 53		
+jaha:54	jaha	54	LINEA 54		
+jaha:54:25cb78e010e4c46a	jaha	54	LINEA 54	Circular Ida	Ida
+jaha:54:7ac514306cd2aa6e	jaha	54	LINEA 54	Circular Vuelta	Vuelta
+jaha:55	jaha	55	LINEA 55		
+jaha:55:64eaaff2fe9315d7	jaha	55	LINEA 55	Directo Ida	Ida
+jaha:55:5f4408d2c54365e6	jaha	55	LINEA 55	Directo Vuelta	Vuelta
+jaha:55:0da88bb680f590c4	jaha	55	LINEA 55	Lerida Ida	Ida
+jaha:55:5a8f0563df5880a5	jaha	55	LINEA 55	Lerida Vuelta	Vuelta
+jaha:55:ca5ecefe27f49085	jaha	55	LINEA 55	Linea 55	
+jaha:55:c27ae2a513804022	jaha	55	LINEA 55	Lucerito Ida	Ida
+jaha:55:893fe3b9e76bba46	jaha	55	LINEA 55	Lucerito Vuelta	Vuelta
+jaha:56	jaha	56	LINEA 56		
+jaha:56:67fabc5b6ab06dbc	jaha	56	LINEA 56	A – Mita’i – IDA	Ida
+jaha:56:c4af72063f57b08a	jaha	56	LINEA 56	A – Mita’i – VUELTA	Vuelta
+jaha:56:493752afbef70182	jaha	56	LINEA 56	B – Mita’i – IDA	Ida
+jaha:56:4c860eba1366bd54	jaha	56	LINEA 56	B – Mita’i – VUELTA	Vuelta
+jaha:56:98d9c9d1d61d04e5	jaha	56	LINEA 56	C – Kokuere – IDA	Ida
+jaha:56:1aeb6a04de2aeb04	jaha	56	LINEA 56	C – Kokuere – VUELTA	Vuelta
+jaha:56:d54f1912353d54dd	jaha	56	LINEA 56	D – Anahí – IDA	Ida
+jaha:56:6e8fe4432f372109	jaha	56	LINEA 56	D – Anahí – VUELTA	Vuelta
+jaha:56:b66c6a347361b59b	jaha	56	LINEA 56	L – Lérida – IDA	Ida
+jaha:56:d90018a2958589b1	jaha	56	LINEA 56	L – Lérida – VUELTA	Vuelta
+jaha:58	jaha	58	LINEA 58		
+jaha:58:657d9a4c8f039acb	jaha	58	LINEA 58	RAMAL ROJAS CAÑADA - IDA	Ida
+jaha:58:0abc2ed0a9eb3731	jaha	58	LINEA 58	RAMAL ROJAS CAÑADA - VUELTA	Vuelta
+jaha:58:50da3e1d5f5d3479	jaha	58	LINEA 58	Ramal Rojas Cañada - La Querencia	
+jaha:88	jaha	88	LINEA 88		
+jaha:88:3ed897b04cdf9784	jaha	88	LINEA 88	Caaguazu Ida	Ida
+jaha:88:4a83fd8c47a303cf	jaha	88	LINEA 88	Caaguazu Vuelta	Vuelta
+jaha:88:3c83aad18e097683	jaha	88	LINEA 88	La Lomita Ida	Ida
+jaha:88:94fb660f67659cf5	jaha	88	LINEA 88	La Lomita Vuelta	Vuelta
+jaha:88:9d852c61dedcf0c6	jaha	88	LINEA 88	Villeta Ida	Ida
+jaha:88:500fe750f29636ae	jaha	88	LINEA 88	Villeta Vuelta	Vuelta
+jaha:96	jaha	96	LINEA 96		
+jaha:96:25cb78e010e4c46a	jaha	96	LINEA 96	Circular Ida	Ida
+jaha:96:7ac514306cd2aa6e	jaha	96	LINEA 96	Circular Vuelta	Vuelta
+jaha:101	jaha	101	LINEA 101-B		
+jaha:101:44136492e240c400	jaha	101	LINEA 101-B	PUERTO FALCON - ASUNCION	
+jaha:101:1ea7bf288aade46a	jaha	101	LINEA 101-B	RAMAL CIRCULAR	
+jaha:110	jaha	110	LINEA 110		
+jaha:110:c52bccd682f49961	jaha	110	LINEA 110	Directo Brisas del Lago Ida	Ida
+jaha:110:74b603717db329c0	jaha	110	LINEA 110	Directo Brisas del Lago Vuelta	Vuelta
+jaha:110:f9070de4cf691f16	jaha	110	LINEA 110	Isla Valle Ida	Ida
+jaha:110:d36b5488c83b8304	jaha	110	LINEA 110	Isla Valle Vuelta	Vuelta
+jaha:110:ae46c2120efcf6ad	jaha	110	LINEA 110	Villa CONAVI I y II Ida	Ida
+jaha:110:7512228f708d2e84	jaha	110	LINEA 110	Villa CONAVI I y II Vuelta	Vuelta
+jaha:128	jaha	128	LINEA 128		
+jaha:133	jaha	133	LINEA 133		
+jaha:133:72294b0e56440497	jaha	133	LINEA 133	CIRCULAR IDA	Ida
+jaha:133:094904ea7c8134cc	jaha	133	LINEA 133	CIRCULAR VUELTA	Vuelta
+jaha:165	jaha	165	LINEA 165		
+jaha:165:59882bc03bf1918e	jaha	165	LINEA 165	Mariano Roque Alonso Ida y Vuelta	
+jaha:165:7700307263f1b421	jaha	165	LINEA 165	Ministerio de Salud Publica Ida y Vuelta	
+jaha:165:1d72fc1b4680d59e	jaha	165	LINEA 165	Principal	
+jaha:165:9987d4dd49b7b221	jaha	165	LINEA 165	RAMAL MSP	
+jaha:187	jaha	187	LINEA 187		
+jaha:187:6edd1c4e077f5596	jaha	187	LINEA 187	Nueva Italia-Guarambare-Ruta 1-IPS	
+jaha:187:c89958e603c056e1	jaha	187	LINEA 187	Potrerito-San Antonio-IPS	
+jaha:203	jaha	203	LINEA 203		
+jaha:203:a86f9ce0a40efbc8	jaha	203	LINEA 203	Circular 1	
+jaha:203:2402909d130f89b3	jaha	203	LINEA 203	Circular 2	
+jaha:220	jaha	220	LINEA 220		
+jaha:232	jaha	232	LINEA 232		
+jaha:232:778cdb18a35e9d98	jaha	232	LINEA 232	RAMAL BARRIO CONCORDIA (IDA Y VUELTA)	
+jaha:232:f6bf3a05c88c8766	jaha	232	LINEA 232	Ruta 1 Ida	Ida
+jaha:232:758b8d251cc3e8d3	jaha	232	LINEA 232	Ruta 1 Vuelta	Vuelta
+jaha:233	jaha	233	LINEA 233		
+jaha:233:25cb78e010e4c46a	jaha	233	LINEA 233	Circular Ida	Ida
+jaha:233:7ac514306cd2aa6e	jaha	233	LINEA 233	Circular Vuelta	Vuelta
+jaha:233:1d72fc1b4680d59e	jaha	233	LINEA 233	Principal	
+jaha:454	jaha	454	LINEA 454		
+jaha:454:558b7662033d14b3	jaha	454	LINEA 454	Canal 13	
+jaha:454:7be46c893d634396	jaha	454	LINEA 454	Mariano Roque Alonso Ida	Ida
+jaha:454:6c3444821fb7fb31	jaha	454	LINEA 454	Mariano Roque Alonso Vuelta	Vuelta
+jaha:454:cfd55c394022a13f	jaha	454	LINEA 454	Super 6	
+jaha:501	jaha	501	LINEA 5		
+jaha:501:a598e79e7445c84a	jaha	501	LINEA 5	CIRCULAR	
+jaha:1101	jaha	1101	BUHO 1		
+jaha:1101:f31df826726ef569	jaha	1101	BUHO 1	ENTRADA ASUNCION	
+jaha:1101:56e462e1f59fa083	jaha	1101	BUHO 1	SALIDA ASUNCION	
+jaha:1501	jaha	1501	LINEA 15-1		
+jaha:1501:7e0063491c245cdb	jaha	1501	LINEA 15-1	15-1 Ida	Ida
+jaha:1501:53eec0e7469301d5	jaha	1501	LINEA 15-1	15-1 Vuelta	Vuelta
+jaha:1502	jaha	1502	LINEA 15-2		
+jaha:1502:a012027059d67cbb	jaha	1502	LINEA 15-2	15-2 Ida	Ida
+jaha:1502:4abae512597741b8	jaha	1502	LINEA 15-2	15-2 Vuelta	Vuelta
+jaha:1503	jaha	1503	LINEA 15-3		
+jaha:1503:4d24ed5e50d8b66b	jaha	1503	LINEA 15-3	15-3 Salida Norte	
+jaha:1503:77fde28dc1c2e5aa	jaha	1503	LINEA 15-3	15-3 Salida Sur	
+jaha:1503:2b8d9bd3b934808e	jaha	1503	LINEA 15-3	15-3 TERMINAL DIRECTO	
+jaha:1504	jaha	1504	LINEA 15-4		
+jaha:1504:f41b119a7fec7c5a	jaha	1504	LINEA 15-4	15-4 Ida	Ida
+jaha:1504:170978c880ca23ce	jaha	1504	LINEA 15-4	15-4 Vuelta	Vuelta
+jaha:3001	jaha	3001	LINEA E1		
+jaha:3001:e717f1780b493395	jaha	3001	LINEA E1	E1 - IDA	Ida
+jaha:3001:11ea338167bf53b7	jaha	3001	LINEA E1	E1 - VUELTA	Vuelta
+jaha:3002	jaha	3002	LINEA E2		
+jaha:3002:dba4d4bf6b930572	jaha	3002	LINEA E2	LINEA E2 IDA	Ida
+jaha:3002:48c7ba7bb53b21cb	jaha	3002	LINEA E2	LINEA E2 VUELTA	Vuelta
+jaha:3003	jaha	3003	LINEA E3		
+jaha:3003:99ff40219d3cf98e	jaha	3003	LINEA E3	E3 - IDA	Ida
+jaha:3003:201f0f4616012399	jaha	3003	LINEA E3	LINEA E3 - VUELTA	Vuelta
+jaha:3703	jaha	3703	LINEA 37-C		
+jaha:3703:92ea8b4be301a27e	jaha	3703	LINEA 37-C	BARRIO SAN BLAS	
+jaha:3703:22357f354c88c91b	jaha	3703	LINEA 37-C	IDA - BARRIO SAN BLAS	Ida
+jaha:3703:394c5a3798e934ea	jaha	3703	LINEA 37-C	RAMAL SANTA ANA - VUELTA	Vuelta
+jaha:3703:98affff1611e8a4f	jaha	3703	LINEA 37-C	TERMINAL BARRIO SAN BLAS	
+jaha:9602	jaha	9602	LINEA 96 F		
+jaha:15103	jaha	15103	BUHO 3		
+jaha:15103:be351bfb74713f0d	jaha	15103	BUHO 3	BUHO 3 - NOCTURNO ENTRADA	
+jaha:15103:6f65df0d201833f4	jaha	15103	BUHO 3	BUHO 3 - NOCTURNO SALIDA	
+jaha:16501	jaha	16501	LINEA 165-A		
+jaha:16527	jaha	16527	LINEA 165 - 27		
+mas:mas_14	mas	mas_14	Minga Guasu SA		
+mas:mas_14:dc4f611bc2b50182	mas	mas_14	Minga Guasu SA	ABASTO ESTE DERECHA	
+mas:mas_14:a622061f6e9dd8c6	mas	mas_14	Minga Guasu SA	ABASTO ESTE-IZQUIERDA	
+mas:mas_14:87b0e67866e5f17b	mas	mas_14	Minga Guasu SA	ALIMENTADOR KM20	
+mas:mas_14:e4ce0ba31bde2692	mas	mas_14	Minga Guasu SA	ALIMENTADOR KM30	
+mas:mas_14:f00f352cbe1eb6ac	mas	mas_14	Minga Guasu SA	CDE - KM14 MINGA	
+mas:mas_14:ad4911d2f0c372dd	mas	mas_14	Minga Guasu SA	CDE-KM34 DIRECTO	
+mas:mas_14:efc439d47fc8f961	mas	mas_14	Minga Guasu SA	CDE - MG CONAVI	
+mas:mas_14:87ecd98d48b1eeca	mas	mas_14	Minga Guasu SA	KM34-CDE DIRECTO	
+mas:mas_14:cb5286cdd7184071	mas	mas_14	Minga Guasu SA	MG CONAVI-CDE	
+mas:mas_14:8c56d14e956b14e2	mas	mas_14	Minga Guasu SA	MINGA KM14 - CDE	
+mas:mas_1	mas	mas_1	LINEA 2y7		
+mas:mas_1:882a0f46008fdedd	mas	mas_1	LINEA 2y7	13-PASO CORREO-VUELTA	Vuelta
+mas:mas_1:2fe666b873fc8676	mas	mas_1	LINEA 2y7	414-AREGUA-LIMPIO-IDA	Ida
+mas:mas_1:213bfec0cce1e363	mas	mas_1	LINEA 2y7	Guarani MRA - Sajonia	
+mas:mas_1:62935b182a268184	mas	mas_1	LINEA 2y7	Guarani - Sajonia - MRA	
+mas:mas_1:99504feb51d36014	mas	mas_1	LINEA 2y7	LIMPIO-AREGUA-VUELTA	Vuelta
+mas:mas_1:acaff6f4a36c1593	mas	mas_1	LINEA 2y7	PASO CORREO-IDA	Ida
+mas:mas_15	mas	mas_15	LINEA 12		
+mas:mas_15:1dac239351abe1db	mas	mas_15	LINEA 12	ANAHI-IDA	Ida
+mas:mas_15:daaba94d57583891	mas	mas_15	LINEA 12	ANAHI-VUELTA	Vuelta
+mas:mas_15:1f9ecb65570a50fa	mas	mas_15	LINEA 12	CAMPO VERDE PY02-IDA LARGO	Ida
+mas:mas_15:1e7389adda7a1c91	mas	mas_15	LINEA 12	CAMPO VERDE PY02-VUELTA LARGO	Vuelta
+mas:mas_15:04377ea67d7c2c02	mas	mas_15	LINEA 12	CIA 8 y 9 PY02 KM 21-IDA LARGO	Ida
+mas:mas_15:7234a7e3730ccecc	mas	mas_15	LINEA 12	CIA 8 y 9 PY02 KM 21-VUELTA LARGO	Vuelta
+mas:mas_15:77d7d08ac0fe7a0f	mas	mas_15	LINEA 12	CLINICAS-CIRCULAR	
+mas:mas_15:922f8915e6a57bd3	mas	mas_15	LINEA 12	FLORIDA-IDA	Ida
+mas:mas_15:11789a2cf04c12e0	mas	mas_15	LINEA 12	FLORIDA-VUELTA	Vuelta
+mas:mas_15:e5d9c9249c61a9df	mas	mas_15	LINEA 12	FLORIDA-CIRCULAR	
+mas:mas_15:8102664ac57102e6	mas	mas_15	LINEA 12	IPVU-IDA	Ida
+mas:mas_15:fe7918f06bc770bd	mas	mas_15	LINEA 12	KENNEDY-IDA	Ida
+mas:mas_15:cf3ea91a041c8cf6	mas	mas_15	LINEA 12	KENNEDY-VUELTA	Vuelta
+mas:mas_15:813f136f2122a18c	mas	mas_15	LINEA 12	LIBERTAD-CIRCULAR	
+mas:mas_15:71ff14c6b0f86057	mas	mas_15	LINEA 12	MOLINO-IDA	Ida
+mas:mas_15:4fd0d25606756dd6	mas	mas_15	LINEA 12	MOLINO-VUELTA	Vuelta
+mas:mas_15:45c6338b83b62b26	mas	mas_15	LINEA 12	SAN MIGUEL-IDA	Ida
+mas:mas_15:019bb6d683e282d0	mas	mas_15	LINEA 12	SINALCO-IDA	Ida
+mas:mas_15:20995443ef545029	mas	mas_15	LINEA 12	SINALCO-VUELTA	Vuelta
+mas:mas_15:b5b0cd303a834a6c	mas	mas_15	LINEA 12	THOMPSON-IDA	Ida
+mas:mas_15:930a93067a6fcae8	mas	mas_15	LINEA 12	THOMPSON-VUELTA	Vuelta
+mas:mas_15:7cef750dc3276289	mas	mas_15	LINEA 12	TOLEDO KM 26 D027 IDA-LARGO	Ida
+mas:mas_15:b77b533a53827aea	mas	mas_15	LINEA 12	TOLEDO KM 26 D027 VUELTA-LARGO	Vuelta
+mas:mas_15:ebe37244710a6316	mas	mas_15	LINEA 12	TOLEDO PY02 KM 21-IDA LARGO	Ida
+mas:mas_15:64c18a8521fb98f3	mas	mas_15	LINEA 12	TOLEDO PY02 KM 21-VUELTA LARGO	Vuelta
+mas:mas_15:c08b13ff4c7e4231	mas	mas_15	LINEA 12	VILLA KM 23 D027 IDA-LARGO	Ida
+mas:mas_15:6c8501178cbda3a9	mas	mas_15	LINEA 12	VILLA KM 23 D027 VUELTA-LARGO	Vuelta
+mas:mas_15:45b606c3f9b155b1	mas	mas_15	LINEA 12	VILLA MORRA INTEGRACION-IDA	Ida
+mas:mas_15:e878688a03de123a	mas	mas_15	LINEA 12	VILLA MORRA INTEGRACION-VUELTA	Vuelta
+mas:mas_7	mas	mas_7	LINEA 13.2		
+mas:mas_7:abc9033f9b893b91	mas	mas_7	LINEA 13.2	ARTIGAS-B.OBRERO-SACRAMENTO	
+mas:mas_7:0eccdd40c89d74a1	mas	mas_7	LINEA 13.2	R.LPETTIT-ZEBALLOS	
+mas:mas_7:14458b0bbf95be29	mas	mas_7	LINEA 13.2	SACRAMENTO-B.OBRERO-ARTIGAS	
+mas:mas_7:a805c77223debf6d	mas	mas_7	LINEA 13.2	ZEBALLOS-R.L.PETTIT	
+mas:mas_8	mas	mas_8	LINEA 16-2		
+mas:mas_8:1602d388d6dafa50	mas	mas_8	LINEA 16-2	ITINERARIO IDA	Ida
+mas:mas_8:430fd1892cf1788b	mas	mas_8	LINEA 16-2	ITINERARIO VUELTA	Vuelta
+mas:mas_25	mas	mas_25	LINEA 18		
+mas:mas_25:7f2c4e1e5485307d	mas	mas_25	LINEA 18	SAN LORENZO-IPS-TERMINAL-CIRCULAR	
+mas:mas_25:fb919b120cb27704	mas	mas_25	LINEA 18	TERMINAL-IPS-SAN LORENZO-CIRCULAR	
+mas:mas_13	mas	mas_13	LINEA 19		
+mas:mas_13:283b670e1092a3c9	mas	mas_13	LINEA 19	CALLE´I-IDA	Ida
+mas:mas_13:9d5f0169b5f9112f	mas	mas_13	LINEA 19	CALLE´I-VUELTA	Vuelta
+mas:mas_9	mas	mas_9	LINEA 21.96		
+mas:mas_9:d33a2a8b1760d44b	mas	mas_9	LINEA 21.96	CORRALES-IDA	Ida
+mas:mas_9:755b92910fedf25d	mas	mas_9	LINEA 21.96	CORRALES-VUELTA	Vuelta
+mas:mas_9:af31e71fc5216f67	mas	mas_9	LINEA 21.96	INTEGRACION VILLA CONSTITUCION L21-IDA	Ida
+mas:mas_9:07c6ebcb55bd041e	mas	mas_9	LINEA 21.96	INTEGRACION VILLA CONSTITUCION L21-VUELTA	Vuelta
+mas:mas_9:257498b58b1c98cb	mas	mas_9	LINEA 21.96	INTEGRACION VILLA CONSTITUCION L96-IDA	Ida
+mas:mas_9:8102664ac57102e6	mas	mas_9	LINEA 21.96	IPVU-IDA	Ida
+mas:mas_9:c62d075978766c1a	mas	mas_9	LINEA 21.96	IPVU-VUELTA	Vuelta
+mas:mas_9:51f432cb7b6239ff	mas	mas_9	LINEA 21.96	ZONA NORTE-IDA	Ida
+mas:mas_9:bfb943bffa67a83a	mas	mas_9	LINEA 21.96	ZONA NORTE-VUELTA	Vuelta
+mas:mas_20	mas	mas_20	LINEA 26		
+mas:mas_20:794ae3e25f1506ba	mas	mas_20	LINEA 26	MCAL. LOPEZ-IDA	Ida
+mas:mas_20:5385820663f112af	mas	mas_20	LINEA 26	MCAL. LOPEZ-VUELTA	Vuelta
+mas:mas_2	mas	mas_2	LINEA 36		
+mas:mas_2:dead76e6ccdca447	mas	mas_2	LINEA 36	IDENTIFICACIONES-IDA	Ida
+mas:mas_2:920336235b7fcfdd	mas	mas_2	LINEA 36	IDENTIFICACIONES-VUELTA	Vuelta
+mas:mas_2:3f016b180f4ea900	mas	mas_2	LINEA 36	PIQUETE CUE-IDA	Ida
+mas:mas_2:66c6d26804db9285	mas	mas_2	LINEA 36	PIQUETE CUE-VUELTA	Vuelta
+mas:mas_2:c8d766ba60c8cfd5	mas	mas_2	LINEA 36	VILLA JARDIN-IDA	Ida
+mas:mas_2:65516103ed37a2a2	mas	mas_2	LINEA 36	VILLA JARDIN-VUELTA	Vuelta
+mas:mas_4	mas	mas_4	LINEA 44		
+mas:mas_4:c666add25ddf5983	mas	mas_4	LINEA 44	ARTIGAS - VILLA HAYES-VUELTA	Vuelta
+mas:mas_4:08a9fe8c93836dba	mas	mas_4	LINEA 44	COLONIA-AUTOPISTA-IDA	Ida
+mas:mas_4:9066030d2da5d332	mas	mas_4	LINEA 44	COLONIA-AUTOPISTA-VUELTA	Vuelta
+mas:mas_4:138455e0e211c558	mas	mas_4	LINEA 44	MARIANO INTEGRACION-IDA	Ida
+mas:mas_4:fac74fa09b2bbcc3	mas	mas_4	LINEA 44	MARIANO INTEGRACION-VUELTA	Vuelta
+mas:mas_4:208ffcaef455f630	mas	mas_4	LINEA 44	MRA - ARTIGAS-IDA	Ida
+mas:mas_4:e5a14281a06f8599	mas	mas_4	LINEA 44	MRA - ARTIGAS-VUELTA	Vuelta
+mas:mas_4:2e18273dda9574c1	mas	mas_4	LINEA 44	SALADO-ABASTO-IDA	Ida
+mas:mas_4:8be2ab400fd737c1	mas	mas_4	LINEA 44	SALADO-ABASTO-VUELTA	Vuelta
+mas:mas_4:47a00228ceac3f04	mas	mas_4	LINEA 44	VILLA HAYES - ARTIGAS-IDA	Ida
+mas:mas_4:5ce39e62570fc9ef	mas	mas_4	LINEA 44	VILLA JARDIN-ABASTO-IDA	Ida
+mas:mas_10	mas	mas_10	LINEA 48.51		
+mas:mas_10:a2b2b4a9c2e6d5c2	mas	mas_10	LINEA 48.51	ARTIGAS - LIMPIO-IDA	Ida
+mas:mas_10:801463735f641f31	mas	mas_10	LINEA 48.51	ARTIGAS - LIMPIO-VUELTA	Vuelta
+mas:mas_10:445f48b076dc923d	mas	mas_10	LINEA 48.51	AUTOPISTA-IDA	Ida
+mas:mas_10:4582569dc1dce140	mas	mas_10	LINEA 48.51	AUTOPISTA-VUELTA	Vuelta
+mas:mas_10:dd8bb4f350eff5a1	mas	mas_10	LINEA 48.51	BUHO 2 - IDA	Ida
+mas:mas_10:55ef5ce98783a3d2	mas	mas_10	LINEA 48.51	BUHO 2 - VUELTA	Vuelta
+mas:mas_10:bdf23fb424e76d2b	mas	mas_10	LINEA 48.51	BUHO 4 - IDA	Ida
+mas:mas_10:613608686ad6e4e1	mas	mas_10	LINEA 48.51	BUHO 4 - VUELTA	Vuelta
+mas:mas_10:625d8c12c81ac698	mas	mas_10	LINEA 48.51	CAACUPEMI-IDA	Ida
+mas:mas_10:2814dacd6c75efff	mas	mas_10	LINEA 48.51	CAACUPEMI-VUELTA	Vuelta
+mas:mas_10:4d80d813f1a4b2e6	mas	mas_10	LINEA 48.51	EMBOSCADA-PTO PABLA-IDA	Ida
+mas:mas_10:0a9d5d4c5018b950	mas	mas_10	LINEA 48.51	EMBOSCADA-PTO PABLA-VUELTA	Vuelta
+mas:mas_10:dead76e6ccdca447	mas	mas_10	LINEA 48.51	IDENTIFICACIONES-IDA	Ida
+mas:mas_10:920336235b7fcfdd	mas	mas_10	LINEA 48.51	IDENTIFICACIONES-VUELTA	Vuelta
+mas:mas_10:0c5a59f4f9b193fa	mas	mas_10	LINEA 48.51	MAKA.I-VUELTA	Vuelta
+mas:mas_10:cc357079c8b2e551	mas	mas_10	LINEA 48.51	MAKA.I-CIRCULAR	
+mas:mas_10:7764fa20058aca29	mas	mas_10	LINEA 48.51	VILLA MADRID-LIMPIO-IDA	Ida
+mas:mas_10:668aa7b0d2630bed	mas	mas_10	LINEA 48.51	VILLA MADRID-LIMPIO-VUELTA	Vuelta
+mas:mas_26	mas	mas_26	LINEA 52		
+mas:mas_26:29dae83289ea2df3	mas	mas_26	LINEA 52	KM27-IDA	Ida
+mas:mas_26:49e95047000e64a9	mas	mas_26	LINEA 52	KM27-VUELTA	Vuelta
+mas:mas_26:dae21313a9adbf30	mas	mas_26	LINEA 52	THOMPSOM INTEGRACION-IDA	Ida
+mas:mas_26:059771fe0b1efbdc	mas	mas_26	LINEA 52	THOMPSOM INTEGRACION-VUELTA	Vuelta
+mas:mas_27	mas	mas_27	LINEA 85		
+mas:mas_27:e80323e0fb8bc619	mas	mas_27	LINEA 85	GUARAMBARE-IPS-IDA	Ida
+mas:mas_27:3409dbe1226ab281	mas	mas_27	LINEA 85	GUARAMBARE-IPS-VUELTA	Vuelta
+mas:mas_11	mas	mas_11	LINEA 101		
+mas:mas_11:09c17b2d001f6c34	mas	mas_11	LINEA 101	ASUNCIÓN-NANAWA-CIRCULAR	
+mas:mas_11:c7ee469c057a5d9d	mas	mas_11	LINEA 101	NANAWA-ASUNCIÓN-CIRCULAR	
+mas:mas_6	mas	mas_6	LINEA 111		
+mas:mas_6:ebae3c7187d4614a	mas	mas_6	LINEA 111	AMPARO-IDA	Ida
+mas:mas_6:8dca42ffc2161ee4	mas	mas_6	LINEA 111	AMPARO-VUELTA	Vuelta
+mas:mas_6:f7880ea46412b66e	mas	mas_6	LINEA 111	COSTA FLEITAS-IDA	Ida
+mas:mas_6:2f3a7d006edb9645	mas	mas_6	LINEA 111	COSTA FLEITAS-VUELTA	Vuelta
+mas:mas_6:dc38a39a45d5fc55	mas	mas_6	LINEA 111	DIRECTO-IDA	Ida
+mas:mas_6:4174e81cce24879d	mas	mas_6	LINEA 111	DIRECTO-VUELTA	Vuelta
+mas:mas_17	mas	mas_17	LINEA 242		
+mas:mas_17:f7419023aa86d100	mas	mas_17	LINEA 242	YPACARAI-TOA-IDA	Ida
+mas:mas_17:30259b0c8f06ce9e	mas	mas_17	LINEA 242	YPACARAI-VUELTA-TOA	Vuelta
+mas:mas_28	mas	mas_28	LINEA 1001		
+mas:mas_28:9ee439ac7935d55d	mas	mas_28	LINEA 1001	DON BOSCO-REMANSITO-VUELTA	Vuelta
+mas:mas_28:fdfa07cbae447df3	mas	mas_28	LINEA 1001	DON BOSCO-SAN MIGUEL-VUELTA	Vuelta
+mas:mas_28:3f6e3c6f32c217d5	mas	mas_28	LINEA 1001	KM 13-TERMINAL-VUELTA	Vuelta
+mas:mas_28:7bf85b8292373d15	mas	mas_28	LINEA 1001	REMANSITO-DON BOSCO-IDA	Ida
+mas:mas_28:f4dd04dd778dbd36	mas	mas_28	LINEA 1001	SAN MIGUEL-DON BOSCO-IDA	Ida
+mas:mas_28:4895cf492eb06c5f	mas	mas_28	LINEA 1001	TERMINAL - KM13-IDA	Ida
+mas:mas_29	mas	mas_29	LINEA 1002		
+mas:mas_29:8ab7021a0ca7cbc3	mas	mas_29	LINEA 1002	4 POTRERO - IDA	Ida
+mas:mas_29:ace028f4c088951a	mas	mas_29	LINEA 1002	4 POTRERO - VUELTA	Vuelta
+mas:mas_29:f6923043ac7787c8	mas	mas_29	LINEA 1002	AMISTAD R14 - LICEO AZOTEA	
+mas:mas_29:0fd280a3da9270ca	mas	mas_29	LINEA 1002	ARROYO PORA - IDA	Ida
+mas:mas_29:152ea7106dc9be39	mas	mas_29	LINEA 1002	ARROYO PORA - VUELTA	Vuelta
+mas:mas_29:eb129e6f6b4cfa20	mas	mas_29	LINEA 1002	CAMBYRETA IDA	Ida
+mas:mas_29:9b3d937d4a720774	mas	mas_29	LINEA 1002	CAMBYRETA VUELTA	Vuelta
+mas:mas_29:5c67496f1e4ceca3	mas	mas_29	LINEA 1002	ETAPA S. PEDRO - JARDIN R14	
+mas:mas_29:878c9e42900d8f0c	mas	mas_29	LINEA 1002	GRAN HOSPITAL-IDA	Ida
+mas:mas_29:a8521ac93bc4e059	mas	mas_29	LINEA 1002	GRAN HOSPITAL - VUELTA	Vuelta
+mas:mas_29:41b49f83c9643c56	mas	mas_29	LINEA 1002	GUAVIYU - IDA	Ida
+mas:mas_29:fb76585b8ce13f44	mas	mas_29	LINEA 1002	GUAVIYU - VUELTA	Vuelta
+mas:mas_29:30dc948446f1ceb6	mas	mas_29	LINEA 1002	JARDIN R14 - ETAPA S. PEDRO	
+mas:mas_29:d2412b5ed9d576d1	mas	mas_29	LINEA 1002	LICEO AZOTEA - AMISTAD R14	
+mas:mas_29:dfb92a0cce046fe9	mas	mas_29	LINEA 1002	LICEO C13 - SAN MIGUEL	
+mas:mas_29:52865c7a24acc385	mas	mas_29	LINEA 1002	NUEVA ALBORADA IDA	Ida
+mas:mas_29:0206b88183a89666	mas	mas_29	LINEA 1002	NUEVA ALBORADA VUELTA	Vuelta
+mas:mas_29:3dd440362073bc83	mas	mas_29	LINEA 1002	SAN MIGUEL - LICEO C13	
+mas:mas_29:81e961c2de610ff1	mas	mas_29	LINEA 1002	TRINIDAD PUERTO - IDA	Ida
+mas:mas_29:a1cc1138d9e5a7ed	mas	mas_29	LINEA 1002	TRINIDAD PUERTO - VUELTA	Vuelta
