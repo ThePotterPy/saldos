@@ -11,7 +11,7 @@ Esta vía usa un servidor macOS de GitHub y requiere que estos archivos estén e
 3. Si termina correctamente, descargá el artefacto **Saldo-de-viaje-iOS-sin-firmar**. El ZIP de GitHub contiene el `.ipa` compilado para iPhone (arm64).
 4. El flujo ejecuta las pruebas de saldo y comprueba que el paquete incluya el aviso de uso NFC. Para instalarlo todavía hay que firmar la app con el perfil de Apple correspondiente.
 
-El proyecto iOS actual consulta y muestra el saldo, incluido el crédito cuando es legible. El historial, los informes y las etiquetas de buses están implementados en Android y quedan fuera de esta compilación.
+La versión iOS consulta saldo y crédito, muestra número y marca probable, guarda el historial local, detecta posibles transbordos, permite anotar buses y agrupar partes de un pasaje, y genera informes JSON. El informe iOS tiene un formato propio. Admite importar TXT de TagInfo con saldo legible. Las ubicaciones aproximadas y la captura técnica exhaustiva de Android siguen pendientes.
 
 ## Instalar una compilación de desarrollo con NFC
 

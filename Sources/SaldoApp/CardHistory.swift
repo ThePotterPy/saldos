@@ -18,6 +18,7 @@ struct SavedCard: Codable, Identifiable {
     var movements: [TransitMovement]
     var labels: [String: BusLabel]
     var incomplete: Bool
+    var imported: Bool?
 }
 
 @Observable
@@ -40,21 +41,29 @@ final class CardHistory {
         }
     }
 
-    func save(token: String, reading: CardReading) -> SavedCard {
-        var card = cards[token] ?? SavedCard(id: UUID(), capturedAt: .now, balance: reading.balance,
+    func save(token: String, reading: CardReading, imported: Bool = false) -> SavedCard {
+        let matches = reading.number.map { number in cards.filter { $0.value.number == number } } ?? [:]
+        let previousToken = matches.count == 1 ? matches.keys.first : nil
+        let key = (imported ? previousToken : nil) ?? token
+        let priorImport = previousToken.flatMap { $0.hasPrefix("import:") ? cards[$0] : nil }
+        var card = cards[key] ?? priorImport ?? SavedCard(id: UUID(), capturedAt: .now, balance: reading.balance,
                                             number: nil, brand: nil, movements: [], labels: [:], incomplete: true)
-        card.capturedAt = .now
-        card.balance = reading.balance
+        if !imported || card.imported != false {
+            card.capturedAt = .now
+            card.balance = reading.balance
+            card.incomplete = reading.balance.credit == nil || reading.movements == nil || reading.number == nil
+            card.imported = imported
+        }
         card.number = reading.number ?? card.number
         card.brand = reading.brand ?? card.brand
-        card.incomplete = reading.balance.credit == nil || reading.movements == nil || reading.number == nil
         if let movements = reading.movements {
             var seen = Set<String>()
-            card.movements = Array((movements + card.movements).filter { seen.insert($0.id).inserted }.prefix(1000))
+            card.movements = Array((imported && card.imported == false ? card.movements + movements : movements + card.movements).filter { seen.insert($0.id).inserted }.prefix(1000))
             let retained = Set(card.movements.map(\.id))
             card.labels = card.labels.filter { retained.contains($0.key) }
         }
-        cards[token] = card
+        cards[key] = card
+        if let previousToken, previousToken != key, priorImport != nil { cards.removeValue(forKey: previousToken) }
         let retainedCards = Set(latest.prefix(16).map(\.id))
         cards = cards.filter { retainedCards.contains($0.value.id) }
         persist()

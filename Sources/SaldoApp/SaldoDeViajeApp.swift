@@ -111,6 +111,17 @@ private struct CardSummary: View {
             if card.balance.net == nil {
                 Text("No se pudo leer el crédito.").foregroundStyle(.secondary)
             }
+            if card.imported == true {
+                Text("Saldo de un informe importado.").foregroundStyle(.secondary)
+            }
+            if let net = card.balance.net, net >= 0 {
+                DisclosureGroup("Estimar pasajes") {
+                    ForEach([2300, 3400], id: \.self) { fare in
+                        LabeledContent(guaranies(fare), value: "\(net / fare)")
+                    }
+                }
+                .font(.subheadline)
+            }
             if card.incomplete {
                 Text("Lectura parcial. Consultá el historial si faltan movimientos.")
                     .foregroundStyle(.orange)
