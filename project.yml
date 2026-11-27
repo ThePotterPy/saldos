@@ -1,0 +1,41 @@
+name: SaldoViajeIOS
+options:
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  SaldoPackage:
+    path: .
+targets:
+  SaldoViajeIOS:
+    type: application
+    platform: iOS
+    sources:
+      - Sources/SaldoApp
+    dependencies:
+      - package: SaldoPackage
+        product: SaldoCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: py.saldodeviaje.ios
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: NFC.entitlements
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+    attributes:
+      SystemCapabilities:
+        com.apple.NearFieldCommunicationTagReading:
+          enabled: 1
+schemes:
+  SaldoViajeIOS:
+    build:
+      targets:
+        SaldoViajeIOS: all
+    run:
+      config: Debug
+    archive:
+      config: Release

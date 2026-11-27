@@ -1,0 +1,53 @@
+name: Compilar Saldo de viaje para iOS
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unsigned-ios:
+    runs-on: macos-26
+    timeout-minutes: 30
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar XcodeGen
+        run: brew install xcodegen
+
+      - name: Probar lógica de saldo
+        run: swift test
+
+      - name: Generar proyecto de Xcode
+        run: xcodegen generate
+
+      - name: Compilar para iPhone sin firmar
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          xcodebuild -project SaldoViajeIOS.xcodeproj -scheme SaldoViajeIOS \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/SaldoBuild" CODE_SIGNING_ALLOWED=NO build
+
+      - name: Verificar y empaquetar el IPA
+        run: |
+          set -euo pipefail
+          app="$RUNNER_TEMP/SaldoBuild/Build/Products/Release-iphoneos/SaldoViajeIOS.app"
+          executable="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$app/Info.plist")"
+          xcrun lipo -verify_arch arm64 "$app/$executable"
+          usage="$(/usr/libexec/PlistBuddy -c 'Print :NFCReaderUsageDescription' "$app/Info.plist")"
+          test -n "$usage"
+          test "$(/usr/libexec/PlistBuddy -c 'Print :com.apple.developer.nfc.readersession.formats:0' NFC.entitlements)" = TAG
+          payload="$RUNNER_TEMP/SaldoPackage"
+          mkdir -p "$payload/Payload"
+          ditto "$app" "$payload/Payload/SaldoViajeIOS.app"
+          cd "$payload"
+          ditto -c -k --keepParent Payload Saldo-de-viaje-iOS-sin-firmar.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Saldo-de-viaje-iOS-sin-firmar
+          path: ${{ runner.temp }}/SaldoPackage/Saldo-de-viaje-iOS-sin-firmar.ipa
+          if-no-files-found: error

@@ -1,0 +1,5 @@
+version: 1
+bundleID: py.saldodeviaje.ios
+infoPath: Info.plist
+entitlementsPath: NFC.entitlements
+product: SaldoDeViaje
